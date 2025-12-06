@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="0; url=product-cards.html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraSound Pro - Redirecting...</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0a0e27, #1a1f3a);
+            color: #fff;
+            margin: 0;
+        }
+
+        .loader {
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 5px solid rgba(212, 175, 55, 0.3);
+            border-top: 5px solid #d4af37;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        p {
+            margin-top: 20px;
+            color: #a0a0a0;
+        }
+
+        a {
+            color: #d4af37;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="loader">
+        <h1>AuraSound Pro</h1>
+        <div class="spinner"></div>
+        <p>Redirecting to product showcase...</p>
+        <p><a href="product-cards.html">Click here if not redirected automatically</a></p>
+    </div>
+</body>
+
+</html>
